@@ -65,6 +65,14 @@ export default {
           border: 'hsl(var(--sidebar-border))',
           ring: 'hsl(var(--sidebar-ring))',
         },
+        note: {
+          pink: '#FAD3E7',
+          mint: '#CFF5E7',
+          butter: '#FFF3B0',
+          sky: '#CDE7FF',
+          lavender: '#E6D9FF',
+          peach: '#FFD6C4',
+        },
       },
       borderRadius: {
         lg: 'var(--radius)',
